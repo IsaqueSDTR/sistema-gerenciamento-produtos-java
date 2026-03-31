@@ -72,4 +72,4 @@ O projeto está sendo preparado para uma transição de arquitetura Monolítica 
 - [ ] **Dashboard de Indicadores:** Adicionar gráficos de estoque e categorias mais vendidas.
 
 ---
-Desenvolvido como parte dos estudos de desenvolvimento de software. Conecte-se comigo no [LinkedIn](www.linkedin.com/in/isaquesdutra)!
+Desenvolvido como parte dos estudos de desenvolvimento de software. Conecte-se comigo no [www.linkedin.com/in/isaquesdutra]!
