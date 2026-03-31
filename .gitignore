@@ -1,0 +1,44 @@
+### SEGURANÇA E AMBIENTE ###
+.env
+.env.local
+.env.dev
+*.properties
+!src/main/resources/*.properties
+
+### JAVA / MAVEN ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.backup
+pom.xml.restoreCheck
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Não ignore o jar do wrapper do maven
+!.mvn/wrapper/maven-wrapper.jar
+
+### HELPER DE COMPILAÇÃO (Lombok/Annotation Processors) ###
+.apt_generated/
+.factorypath
+
+### IDE - INTELIJ ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### IDE - ECLIPSE ###
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### IDE - VS CODE ###
+.vscode/
+
+### SISTEMA OPERACIONAL ###
+.DS_Store
+Thumbs.db
